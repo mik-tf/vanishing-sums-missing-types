@@ -291,7 +291,7 @@ The two facts about $A$ and $B$ (they vanish, and they are minimal) are also che
 
 # Code and data {#p7.code .unnumbered}
 
-The exact search, the verifiers, the logs of every run, the comparison data for weights 17 to 21, the audit code for the Poonen-Rubinstein counts and the Lean certificate are archived at <https://github.com/mik-tf/vanishing-sums-missing-types>; the archived DOI is added at release. `code/REPRODUCE.md` explains how to reproduce each result.
+The exact search, the verifiers, the logs of every run, the comparison data for weights 17 to 21, the audit code for the Poonen-Rubinstein counts and the Lean certificate are archived at <https://github.com/mik-tf/vanishing-sums-missing-types> and on Zenodo, <https://doi.org/10.5281/zenodo.24562183> (concept DOI, all versions). `code/REPRODUCE.md` explains how to reproduce each result.
 
 # Use of AI {#p7.ai .unnumbered}
 
