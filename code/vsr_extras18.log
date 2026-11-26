@@ -1,0 +1,80 @@
+W=18 only_ours=24 only_authors=0 authors_fail_exact=0
+   bug_test: [('D_nonminimal_sum_of_smaller_types', 5), ('rep_LACKS_f0', 7)]
+extra n=210 p=7 m=30 partition=(2, 2, 2, 2, 2, 3, 5) f0=[0, 8] J=[1, 6] sub_weights=[5, 7] squarefree=True vanishes=True minimal=True valfs=True (i)=True (ii)=True (iii)common=0 ALLOK=True
+   exps mod n = [0, 1, 4, 26, 30, 56, 81, 86, 88, 90, 95, 120, 141, 146, 150, 172, 180, 206]  f_j = [[0, 8], [0, 3, 13], [0, 8], [0, 8], [0, 8], [0, 8], [3, 4, 5, 16, 22]]
+   bug_test: [('rep_LACKS_f0', 7), ('D_nonminimal_sum_of_smaller_types', 5)]
+extra n=210 p=7 m=30 partition=(2, 2, 2, 2, 2, 3, 5) f0=[0, 8] J=[3, 6] sub_weights=[7, 5] squarefree=True vanishes=True minimal=True valfs=True (i)=True (ii)=True (iii)common=0 ALLOK=True
+   exps mod n = [0, 2, 4, 9, 29, 34, 60, 86, 90, 94, 99, 120, 124, 128, 150, 154, 180, 205]  f_j = [[0, 8], [0, 8], [0, 8], [3, 4, 5, 16, 22], [0, 8], [0, 8], [5, 8, 25]]
+   bug_test: [('D_nonminimal_sum_of_smaller_types', 5), ('rep_LACKS_f0', 7)]
+extra n=210 p=7 m=30 partition=(2, 2, 2, 2, 2, 3, 5) f0=[0, 8] J=[1, 4] sub_weights=[5, 7] squarefree=True vanishes=True minimal=True valfs=True (i)=True (ii)=True (iii)common=0 ALLOK=True
+   exps mod n = [0, 2, 4, 9, 34, 60, 64, 86, 90, 94, 115, 120, 124, 128, 154, 180, 185, 205]  f_j = [[0, 8], [0, 3, 13], [0, 8], [0, 8], [3, 4, 5, 16, 22], [0, 8], [0, 8]]
+   bug_test: [('D_nonminimal_sum_of_smaller_types', 5), ('rep_LACKS_f0', 7)]
+extra n=210 p=7 m=30 partition=(2, 2, 2, 2, 2, 3, 5) f0=[0, 2] J=[4, 6] sub_weights=[5, 7] squarefree=True vanishes=True minimal=True valfs=True (i)=True (ii)=True (iii)common=0 ALLOK=True
+   exps mod n = [0, 2, 7, 16, 32, 46, 62, 76, 84, 87, 92, 106, 136, 152, 157, 161, 166, 168]  f_j = [[0, 2], [0, 2], [0, 2], [0, 2], [2, 5, 25], [0, 2], [4, 5, 16, 27, 28]]
+   bug_test: [('rep_LACKS_f0', 7), ('D_nonminimal_sum_of_smaller_types', 5)]
+extra n=210 p=7 m=30 partition=(2, 2, 2, 2, 2, 3, 5) f0=[0, 8] J=[5, 6] sub_weights=[7, 5] squarefree=True vanishes=True minimal=True valfs=True (i)=True (ii)=True (iii)common=0 ALLOK=True
+   exps mod n = [0, 1, 26, 31, 33, 40, 65, 70, 91, 95, 117, 121, 125, 151, 155, 159, 181, 185]  f_j = [[0, 8], [0, 8], [0, 8], [0, 8], [0, 8], [3, 4, 5, 16, 22], [5, 8, 25]]
+   bug_test: [('rep_LACKS_f0', 7), ('D_nonminimal_sum_of_smaller_types', 5)]
+extra n=210 p=7 m=30 partition=(2, 2, 2, 2, 2, 3, 5) f0=[0, 8] J=[5, 6] sub_weights=[7, 5] squarefree=True vanishes=True minimal=True valfs=True (i)=True (ii)=True (iii)common=0 ALLOK=True
+   exps mod n = [0, 1, 26, 30, 34, 56, 60, 86, 111, 116, 118, 120, 125, 141, 150, 180, 202, 206]  f_j = [[0, 8], [0, 8], [0, 8], [0, 8], [0, 8], [3, 4, 5, 16, 22], [0, 3, 13]]
+   bug_test: [('D_nonminimal_sum_of_smaller_types', 5), ('rep_LACKS_f0', 7)]
+extra n=210 p=7 m=30 partition=(2, 2, 2, 2, 2, 3, 5) f0=[0, 2] J=[4, 6] sub_weights=[5, 7] squarefree=True vanishes=True minimal=True valfs=True (i)=True (ii)=True (iii)common=0 ALLOK=True
+   exps mod n = [0, 2, 5, 44, 46, 51, 60, 76, 90, 106, 120, 128, 136, 145, 150, 166, 196, 205]  f_j = [[0, 2], [0, 2], [0, 2], [0, 2], [0, 7, 27], [0, 2], [4, 5, 16, 27, 28]]
+   bug_test: [('D_nonminimal_sum_of_smaller_types', 5), ('rep_LACKS_f0', 7)]
+extra n=210 p=7 m=30 partition=(2, 2, 2, 2, 2, 3, 5) f0=[0, 8] J=[1, 3] sub_weights=[5, 7] squarefree=True vanishes=True minimal=True valfs=True (i)=True (ii)=True (iii)common=0 ALLOK=True
+   exps mod n = [0, 1, 5, 30, 56, 60, 82, 86, 90, 116, 120, 124, 141, 146, 150, 201, 206, 208]  f_j = [[0, 8], [0, 3, 13], [0, 8], [3, 4, 5, 16, 22], [0, 8], [0, 8], [0, 8]]
+   bug_test: [('rep_LACKS_f0', 7), ('D_nonminimal_sum_of_smaller_types', 5)]
+extra n=210 p=7 m=30 partition=(2, 2, 2, 2, 2, 3, 5) f0=[0, 2] J=[5, 6] sub_weights=[7, 5] squarefree=True vanishes=True minimal=True valfs=True (i)=True (ii)=True (iii)common=0 ALLOK=True
+   exps mod n = [0, 2, 7, 32, 46, 51, 62, 76, 84, 92, 106, 122, 136, 152, 161, 166, 168, 191]  f_j = [[0, 2], [0, 2], [0, 2], [0, 2], [0, 2], [4, 5, 16, 27, 28], [0, 7, 27]]
+   bug_test: [('rep_LACKS_f0', 7), ('D_nonminimal_sum_of_smaller_types', 5)]
+extra n=210 p=7 m=30 partition=(2, 2, 2, 2, 2, 3, 5) f0=[0, 2] J=[5, 6] sub_weights=[7, 5] squarefree=True vanishes=True minimal=True valfs=True (i)=True (ii)=True (iii)common=0 ALLOK=True
+   exps mod n = [0, 2, 11, 44, 51, 60, 76, 81, 90, 106, 120, 128, 136, 150, 166, 180, 196, 205]  f_j = [[0, 2], [0, 2], [0, 2], [0, 2], [0, 2], [4, 5, 16, 27, 28], [2, 5, 25]]
+   bug_test: [('rep_LACKS_f0', 7), ('D_nonminimal_sum_of_smaller_types', 5)]
+extra n=210 p=7 m=30 partition=(2, 2, 2, 2, 2, 3, 5) f0=[0, 2] J=[3, 6] sub_weights=[7, 5] squarefree=True vanishes=True minimal=True valfs=True (i)=True (ii)=True (iii)common=0 ALLOK=True
+   exps mod n = [0, 2, 7, 16, 27, 32, 46, 76, 84, 92, 97, 106, 122, 136, 152, 161, 166, 168]  f_j = [[0, 2], [0, 2], [0, 2], [4, 5, 16, 27, 28], [0, 2], [0, 2], [2, 5, 25]]
+   bug_test: [('D_nonminimal_sum_of_smaller_types', 5), ('rep_LACKS_f0', 7)]
+extra n=210 p=7 m=30 partition=(2, 2, 2, 2, 2, 3, 5) f0=[0, 2] J=[3, 6] sub_weights=[5, 7] squarefree=True vanishes=True minimal=True valfs=True (i)=True (ii)=True (iii)common=0 ALLOK=True
+   exps mod n = [0, 2, 7, 16, 32, 46, 62, 71, 76, 84, 92, 122, 136, 141, 152, 161, 166, 168]  f_j = [[0, 2], [0, 2], [0, 2], [0, 7, 27], [0, 2], [0, 2], [4, 5, 16, 27, 28]]
+   bug_test: [('D_nonminimal_sum_of_smaller_types', 5), ('rep_LACKS_f0', 7)]
+extra n=210 p=7 m=30 partition=(2, 2, 2, 2, 2, 3, 5) f0=[0, 2] J=[5, 6] sub_weights=[5, 7] squarefree=True vanishes=True minimal=True valfs=True (i)=True (ii)=True (iii)common=0 ALLOK=True
+   exps mod n = [0, 2, 7, 16, 32, 46, 62, 76, 84, 92, 106, 117, 122, 136, 161, 166, 168, 187]  f_j = [[0, 2], [0, 2], [0, 2], [0, 2], [0, 2], [2, 5, 25], [4, 5, 16, 27, 28]]
+   bug_test: [('D_nonminimal_sum_of_smaller_types', 5), ('rep_LACKS_f0', 7)]
+extra n=210 p=7 m=30 partition=(2, 2, 2, 2, 2, 3, 5) f0=[0, 8] J=[1, 5] sub_weights=[5, 7] squarefree=True vanishes=True minimal=True valfs=True (i)=True (ii)=True (iii)common=0 ALLOK=True
+   exps mod n = [0, 1, 5, 9, 39, 43, 65, 69, 70, 95, 120, 125, 127, 129, 134, 159, 185, 189]  f_j = [[0, 8], [0, 3, 13], [0, 8], [0, 8], [0, 8], [3, 4, 5, 16, 22], [0, 8]]
+   bug_test: [('D_nonminimal_sum_of_smaller_types', 5), ('rep_LACKS_f0', 7)]
+extra n=210 p=7 m=30 partition=(2, 2, 2, 2, 2, 3, 5) f0=[0, 8] J=[4, 6] sub_weights=[5, 7] squarefree=True vanishes=True minimal=True valfs=True (i)=True (ii)=True (iii)common=0 ALLOK=True
+   exps mod n = [0, 1, 5, 31, 39, 61, 65, 70, 91, 116, 121, 123, 125, 130, 155, 181, 185, 207]  f_j = [[0, 8], [0, 8], [0, 8], [0, 8], [5, 8, 25], [0, 8], [3, 4, 5, 16, 22]]
+   bug_test: [('D_nonminimal_sum_of_smaller_types', 5), ('rep_LACKS_f0', 7)]
+extra n=210 p=7 m=30 partition=(2, 2, 2, 2, 2, 3, 5) f0=[0, 2] J=[5, 6] sub_weights=[5, 7] squarefree=True vanishes=True minimal=True valfs=True (i)=True (ii)=True (iii)common=0 ALLOK=True
+   exps mod n = [0, 2, 7, 16, 32, 46, 62, 76, 84, 92, 106, 122, 131, 136, 152, 161, 168, 201]  f_j = [[0, 2], [0, 2], [0, 2], [0, 2], [0, 2], [0, 7, 27], [4, 5, 16, 27, 28]]
+   bug_test: [('rep_LACKS_f0', 7), ('D_nonminimal_sum_of_smaller_types', 5)]
+extra n=210 p=7 m=30 partition=(2, 2, 2, 2, 2, 3, 5) f0=[0, 2] J=[4, 6] sub_weights=[7, 5] squarefree=True vanishes=True minimal=True valfs=True (i)=True (ii)=True (iii)common=0 ALLOK=True
+   exps mod n = [0, 2, 7, 11, 16, 32, 62, 76, 81, 84, 92, 106, 122, 136, 152, 161, 166, 168]  f_j = [[0, 2], [0, 2], [0, 2], [0, 2], [4, 5, 16, 27, 28], [0, 2], [0, 7, 27]]
+   bug_test: [('D_nonminimal_sum_of_smaller_types', 5), ('rep_LACKS_f0', 7)]
+extra n=210 p=7 m=30 partition=(2, 2, 2, 2, 2, 3, 5) f0=[0, 8] J=[5, 6] sub_weights=[5, 7] squarefree=True vanishes=True minimal=True valfs=True (i)=True (ii)=True (iii)common=0 ALLOK=True
+   exps mod n = [0, 1, 5, 9, 31, 61, 70, 86, 91, 93, 95, 100, 125, 151, 155, 177, 181, 185]  f_j = [[0, 8], [0, 8], [0, 8], [0, 8], [0, 8], [5, 8, 25], [3, 4, 5, 16, 22]]
+   bug_test: [('rep_LACKS_f0', 7), ('D_nonminimal_sum_of_smaller_types', 5)]
+extra n=210 p=7 m=30 partition=(2, 2, 2, 2, 2, 3, 5) f0=[0, 8] J=[4, 6] sub_weights=[7, 5] squarefree=True vanishes=True minimal=True valfs=True (i)=True (ii)=True (iii)common=0 ALLOK=True
+   exps mod n = [0, 1, 3, 5, 10, 61, 65, 70, 87, 91, 95, 121, 125, 129, 151, 155, 181, 206]  f_j = [[0, 8], [0, 8], [0, 8], [0, 8], [3, 4, 5, 16, 22], [0, 8], [5, 8, 25]]
+   bug_test: [('D_nonminimal_sum_of_smaller_types', 5), ('rep_LACKS_f0', 7)]
+extra n=210 p=7 m=30 partition=(2, 2, 2, 2, 2, 3, 5) f0=[0, 8] J=[1, 2] sub_weights=[5, 7] squarefree=True vanishes=True minimal=True valfs=True (i)=True (ii)=True (iii)common=0 ALLOK=True
+   exps mod n = [0, 1, 26, 30, 52, 56, 60, 86, 90, 94, 116, 120, 141, 146, 171, 178, 180, 185]  f_j = [[0, 8], [0, 3, 13], [3, 4, 5, 16, 22], [0, 8], [0, 8], [0, 8], [0, 8]]
+   bug_test: [('rep_LACKS_f0', 7), ('D_nonminimal_sum_of_smaller_types', 5)]
+extra n=210 p=7 m=30 partition=(2, 2, 2, 2, 2, 3, 5) f0=[0, 2] J=[4, 6] sub_weights=[7, 5] squarefree=True vanishes=True minimal=True valfs=True (i)=True (ii)=True (iii)common=0 ALLOK=True
+   exps mod n = [0, 2, 7, 16, 46, 62, 67, 76, 84, 92, 106, 122, 136, 152, 161, 166, 168, 207]  f_j = [[0, 2], [0, 2], [0, 2], [0, 2], [4, 5, 16, 27, 28], [0, 2], [2, 5, 25]]
+   bug_test: [('rep_LACKS_f0', 7), ('D_nonminimal_sum_of_smaller_types', 5)]
+extra n=210 p=7 m=30 partition=(2, 2, 2, 2, 2, 3, 5) f0=[0, 2] J=[3, 6] sub_weights=[7, 5] squarefree=True vanishes=True minimal=True valfs=True (i)=True (ii)=True (iii)common=0 ALLOK=True
+   exps mod n = [0, 2, 7, 16, 32, 41, 46, 62, 84, 92, 106, 111, 122, 136, 152, 161, 166, 168]  f_j = [[0, 2], [0, 2], [0, 2], [4, 5, 16, 27, 28], [0, 2], [0, 2], [0, 7, 27]]
+   bug_test: [('D_nonminimal_sum_of_smaller_types', 5), ('rep_LACKS_f0', 7)]
+extra n=210 p=7 m=30 partition=(2, 2, 2, 2, 2, 3, 5) f0=[0, 2] J=[3, 6] sub_weights=[5, 7] squarefree=True vanishes=True minimal=True valfs=True (i)=True (ii)=True (iii)common=0 ALLOK=True
+   exps mod n = [0, 2, 7, 16, 32, 46, 57, 62, 76, 84, 106, 122, 127, 136, 152, 161, 166, 168]  f_j = [[0, 2], [0, 2], [0, 2], [2, 5, 25], [0, 2], [0, 2], [4, 5, 16, 27, 28]]
+   bug_test: [('D_nonminimal_sum_of_smaller_types', 5), ('rep_LACKS_f0', 7)]
+extra n=210 p=7 m=30 partition=(2, 2, 2, 2, 2, 3, 5) f0=[0, 8] J=[3, 6] sub_weights=[5, 7] squarefree=True vanishes=True minimal=True valfs=True (i)=True (ii)=True (iii)common=0 ALLOK=True
+   exps mod n = [0, 1, 5, 27, 31, 61, 65, 69, 70, 91, 95, 121, 146, 151, 153, 155, 160, 185]  f_j = [[0, 8], [0, 8], [0, 8], [5, 8, 25], [0, 8], [0, 8], [3, 4, 5, 16, 22]]
+BUG_TEST outcomes (per subsidiary, in J order) -> count
+(('D_nonminimal_sum_of_smaller_types', 5), ('rep_LACKS_f0', 7)) 14
+(('rep_LACKS_f0', 7), ('D_nonminimal_sum_of_smaller_types', 5)) 10
+TYPE KEYS: number of distinct (p, partition, f0 label, sub weights, n, multiset of D rotation classes): 2
+GROUPS (p, partition, f0, sub_weights, n, D classes) -> count
+(7, (2, 2, 2, 2, 2, 3, 5), (0, 2), (5, 7), 210) 2 12
+(7, (2, 2, 2, 2, 2, 3, 5), (0, 8), (5, 7), 210) 2 12

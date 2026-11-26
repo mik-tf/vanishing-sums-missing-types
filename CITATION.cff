@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Missing types in the conjectural classification of minimal vanishing sums of roots of unity of weights 17 to 21"
+type: software
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+version: "1.0"
+date-released: "2026-11-26"
+repository-code: "https://github.com/mik-tf/vanishing-sums-missing-types"
+license: CC-BY-4.0
+keywords:
+  - vanishing sums of roots of unity
+  - cyclotomic relations
+  - Galois action
+  - exact computation

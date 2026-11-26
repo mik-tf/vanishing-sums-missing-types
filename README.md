@@ -1,0 +1,17 @@
+# Missing types in the conjectural classification of minimal vanishing sums of roots of unity of weights 17 to 21
+
+Author: Michaël Perreault
+
+Version 1.0.
+
+Christie, Dykema and Klep list conjectural types of minimal vanishing sums of roots of unity for weights 17 to 21. This note exhibits two minimal vanishing sums of weight 17 that are not in that list, proves by hand that they vanish and are minimal (Theorem 4), proves without any search that the weight 17 list is not closed under Galois conjugation and so is incomplete (Theorem 6), and reports an exact search (8260, 22349, 56819, 147137 and 401896 classes at weights 17 to 21 against 8258, 22325, 56639, 145587 and 388920, computed). The omissions are traced to code paths of the released generator (Section 7).
+
+Source: [paper.md](paper.md). Text: CC BY 4.0 ([LICENSE-paper.md](LICENSE-paper.md)). Code in `code/`: MIT ([LICENSE](LICENSE)).
+
+## Re-run
+
+Python 3 with numpy, sympy and mpmath; see [code/REPRODUCE.md](code/REPRODUCE.md).
+
+## Cite as
+
+Perreault, M. Missing types in the conjectural classification of minimal vanishing sums of roots of unity of weights 17 to 21, version 1.0. https://github.com/mik-tf/vanishing-sums-missing-types (DOI to be added). See [CITATION.cff](CITATION.cff).

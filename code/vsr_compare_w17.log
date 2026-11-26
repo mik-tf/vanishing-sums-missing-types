@@ -1,0 +1,16 @@
+w=2 types=1 authors_sums=1 ours=1 only_authors=0 only_ours=0 authors_fail_exact=0 secs=0.0
+w=3 types=1 authors_sums=1 ours=1 only_authors=0 only_ours=0 authors_fail_exact=0 secs=0.0
+w=4 types=0 authors_sums=0 ours=0 only_authors=0 only_ours=0 authors_fail_exact=0 secs=0.0
+w=5 types=1 authors_sums=1 ours=1 only_authors=0 only_ours=0 authors_fail_exact=0 secs=0.0
+w=6 types=1 authors_sums=1 ours=1 only_authors=0 only_ours=0 authors_fail_exact=0 secs=0.0
+w=7 types=2 authors_sums=3 ours=3 only_authors=0 only_ours=0 authors_fail_exact=0 secs=0.0
+w=8 types=2 authors_sums=3 ours=3 only_authors=0 only_ours=0 authors_fail_exact=0 secs=0.0
+w=9 types=2 authors_sums=4 ours=4 only_authors=0 only_ours=0 authors_fail_exact=0 secs=0.0
+w=10 types=2 authors_sums=6 ours=6 only_authors=0 only_ours=0 authors_fail_exact=0 secs=0.0
+w=11 types=4 authors_sums=18 ours=18 only_authors=0 only_ours=0 authors_fail_exact=0 secs=0.0
+w=12 types=5 authors_sums=69 ours=69 only_authors=0 only_ours=0 authors_fail_exact=0 secs=0.2
+w=13 types=8 authors_sums=220 ours=220 only_authors=0 only_ours=0 authors_fail_exact=0 secs=0.4
+w=14 types=10 authors_sums=518 ours=518 only_authors=0 only_ours=0 authors_fail_exact=0 secs=1.2
+w=15 types=15 authors_sums=1126 ours=1126 only_authors=0 only_ours=0 authors_fail_exact=0 secs=5.8
+w=16 types=29 authors_sums=2886 ours=2886 only_authors=0 only_ours=0 authors_fail_exact=0 secs=13.7
+w=17 types=51 authors_sums=8258 ours=8260 only_authors=0 only_ours=2 authors_fail_exact=0 secs=57.5

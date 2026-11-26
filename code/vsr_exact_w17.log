@@ -1,0 +1,17 @@
+w=2 classes=1 verified_exact_bad=0 cand=0 tuples=0 search_s=0.00 verify_s=0.00
+w=3 classes=1 verified_exact_bad=0 cand=1 tuples=1 search_s=0.00 verify_s=0.00
+w=4 classes=0 verified_exact_bad=0 cand=1 tuples=0 search_s=0.00 verify_s=0.00
+w=5 classes=1 verified_exact_bad=0 cand=2 tuples=1 search_s=0.00 verify_s=0.00
+w=6 classes=1 verified_exact_bad=0 cand=4 tuples=4 search_s=0.00 verify_s=0.00
+w=7 classes=3 verified_exact_bad=0 cand=5 tuples=7 search_s=0.00 verify_s=0.00
+w=8 classes=3 verified_exact_bad=0 cand=6 tuples=10 search_s=0.00 verify_s=0.00
+w=9 classes=4 verified_exact_bad=0 cand=7 tuples=16 search_s=0.00 verify_s=0.00
+w=10 classes=6 verified_exact_bad=0 cand=13 tuples=26 search_s=0.01 verify_s=0.00
+w=11 classes=18 verified_exact_bad=0 cand=25 tuples=82 search_s=0.01 verify_s=0.01
+w=12 classes=69 verified_exact_bad=0 cand=42 tuples=340 search_s=0.03 verify_s=0.03
+w=13 classes=220 verified_exact_bad=0 cand=59 tuples=998 search_s=0.07 verify_s=0.17
+w=14 classes=518 verified_exact_bad=0 cand=99 tuples=2146 search_s=0.18 verify_s=0.28
+w=15 classes=1126 verified_exact_bad=0 cand=179 tuples=4476 search_s=0.47 verify_s=0.92
+w=16 classes=2886 verified_exact_bad=0 cand=262 tuples=11970 search_s=1.40 verify_s=1.81
+w=17 classes=8260 verified_exact_bad=0 cand=431 tuples=35838 search_s=1.66 verify_s=6.35
+total_s=13.42 N=510510

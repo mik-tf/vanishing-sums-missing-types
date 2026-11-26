@@ -1,0 +1,13 @@
+W=20 types=235 lookup=558
+done 20/235
+done 40/235
+done 60/235
+done 80/235
+done 100/235
+done 120/235
+done 140/235
+done 160/235
+done 180/235
+done 200/235
+done 220/235
+SUMMARY {"W": 20, "types": 235, "with_minimal": 235, "zero": 0, "no_sums": 0, "errors": 0}

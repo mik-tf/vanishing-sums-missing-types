@@ -1,0 +1,6 @@
+n checked: 3..210 (208 values), missing in range: []
+float-cluster exact splits: 0
+ours != PR formula: []
+ours != OEIS: []
+PR formula != OEIS (same n): []
+PR formula vs OEIS over all b-file n=3..20000: [] mismatches

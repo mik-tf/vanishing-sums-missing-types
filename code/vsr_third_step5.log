@@ -1,0 +1,11 @@
+classes (rot+refl) with accepted types: 10
+(0, 1, 7) accepted types per labelling: [6] produced by genf0s: True
+(0, 1, 11) accepted types per labelling: [6] produced by genf0s: True
+(0, 1, 12) accepted types per labelling: [6] produced by genf0s: True
+(0, 1, 13) accepted types per labelling: [6] produced by genf0s: True
+(0, 6, 12) accepted types per labelling: [6] produced by genf0s: True
+(0, 6, 13) accepted types per labelling: [6] produced by genf0s: True
+(0, 6, 17) accepted types per labelling: [6] produced by genf0s: False
+(0, 6, 18) accepted types per labelling: [6] produced by genf0s: False
+(0, 7, 17) accepted types per labelling: [6] produced by genf0s: False
+(0, 7, 18) accepted types per labelling: [6] produced by genf0s: False

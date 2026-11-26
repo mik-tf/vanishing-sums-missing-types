@@ -1,0 +1,69 @@
+=== Part 1: independent exact check of two samples (own Phi_n, full 2^19 subset enumeration)
+Phi_210 degree 48 (expected phi(210) = 48)
+A (f0 label 6): weight 19 distinct=True vanishes_mod_Phi210=True zero_subset_sums=2 (2 = empty+full -> minimal) |float value|=1.21e-15
+B (f0 label 12): weight 19 distinct=True vanishes_mod_Phi210=True zero_subset_sums=2 (2 = empty+full -> minimal) |float value|=1.14e-15
+
+=== Part 2: Prop 2.3 data and subsidiaries
+A (f0 label 6) f_0..f_6 over mu_30 (exponents b of nu_30^b): [[0, 6], [0, 6], [0, 6], [2, 6, 8, 14, 25, 26], [0, 6], [0, 6], [3, 9, 27]]
+   weight partition [2, 2, 2, 2, 2, 3, 6]  f_0 = [0, 6]
+   j=3 f_j=[2, 6, 8, 14, 25, 26] D=f_0-f_j=[0, 6, 10, 11, 17, 21, 23, 29] weight 8 minimal=False decompositions: ['(R_5:R_3) + R_2']
+       ((0, 10, 11, 17, 23, 29), (6, 21))
+   j=6 f_j=[3, 9, 27] D=f_0-f_j=[0, 6, 12, 18, 24] weight 5 minimal=True decompositions: ['R_5']
+       ((0, 6, 12, 18, 24),)
+B (f0 label 12) f_0..f_6 over mu_30 (exponents b of nu_30^b): [[0, 12], [0, 12], [0, 12], [0, 12], [4, 5, 12, 16, 22, 28], [0, 12], [3, 9, 21]]
+   weight partition [2, 2, 2, 2, 2, 3, 6]  f_0 = [0, 12]
+   j=4 f_j=[4, 5, 12, 16, 22, 28] D=f_0-f_j=[0, 1, 7, 12, 13, 19, 20, 27] weight 8 minimal=False decompositions: ['(R_5:R_3) + R_2']
+       ((0, 1, 7, 13, 19, 20), (12, 27))
+   j=6 f_j=[3, 9, 21] D=f_0-f_j=[0, 6, 12, 18, 24] weight 5 minimal=True decompositions: ['R_5']
+       ((0, 6, 12, 18, 24),)
+
+=== Part 3: authors code
+R5R3 type in list: True  weight 6  nonmin8 weight 8
+nonmin8 in the full weight map at weight 8: True  reversed order present: False
+f0 = 1+nu_30^6: TypeGen combos with subsidiaries {(R_5:R_3)+R_2, R_5}: 1
+   partition [6, 3, 2, 2, 2, 2, 2] type ( R_{7} : 1+\nu_{5}^{1} : (( R_{5} : R_{3} ) \oplus R_{2}); R_{5} )
+   genFromType -> [0, 2, 9, 12, 39, 42, 51, 72, 81, 90, 93, 120, 123, 132, 142, 150, 162, 180, 192]  isMinVan -> False  weight 19
+   our exact check of that sorou: vanishes True  zero subset sums 4  distinct True
+   genFromTypeForF0((R_5:R_3)+R_2, f0) -> [0, 1, 6, 11, 12, 18, 21, 24]  (R_5:R_3) rep after rotateFor1: [0, 1, 11, 12, 18, 24]
+   subtractF0 -> f_j = [3, 6, 9, 16, 26, 27]
+   alignment sweep over all placements of (R_5:R_3) and R_2 on the two roots of f_0 = {0,6}:
+      flip0 root0: f_j=[3, 6, 9, 16, 26, 27] minimal=False  <- the authors' placement
+      flip0 root1: f_j=[2, 6, 8, 14, 25, 26] minimal=True
+      flip0 root11: f_j=[4, 5, 6, 16, 22, 28] minimal=True
+      flip0 root12: f_j=[3, 4, 6, 14, 21, 27] minimal=False
+      flip0 root18: f_j=[6, 8, 9, 21, 27, 28] minimal=False
+      flip0 root24: f_j=[2, 3, 6, 9, 21, 22] minimal=False
+      flip1 root0: f_j=[0, 2, 3, 9, 15, 22] minimal=False
+      flip1 root1: f_j=[0, 1, 2, 8, 14, 20] minimal=True
+      flip1 root11: f_j=[0, 4, 10, 11, 22, 28] minimal=True
+      flip1 root12: f_j=[0, 3, 9, 10, 20, 27] minimal=False
+      flip1 root18: f_j=[0, 3, 4, 14, 15, 27] minimal=False
+      flip1 root24: f_j=[0, 8, 9, 15, 27, 28] minimal=False
+   placements giving minimal sums: 4 of 12 ; distinct rotation classes among them: 4
+f0 = 1+nu_30^12: TypeGen combos with subsidiaries {(R_5:R_3)+R_2, R_5}: 1
+   partition [6, 3, 2, 2, 2, 2, 2] type ( R_{7} : 1+\nu_{5}^{2} : (( R_{5} : R_{3} ) \oplus R_{2}); R_{5} )
+   genFromType -> [0, 2, 9, 24, 51, 54, 81, 84, 90, 93, 114, 120, 123, 142, 150, 174, 180, 204, 207]  isMinVan -> False  weight 19
+   our exact check of that sorou: vanishes True  zero subset sums 4  distinct True
+   genFromTypeForF0((R_5:R_3)+R_2, f0) -> [0, 1, 11, 12, 12, 18, 24, 27]  (R_5:R_3) rep after rotateFor1: [0, 1, 11, 12, 18, 24]
+   subtractF0 -> f_j = [3, 9, 12, 16, 26, 27]
+   alignment sweep over all placements of (R_5:R_3) and R_2 on the two roots of f_0 = {0,12}:
+      flip0 root0: f_j=[3, 9, 12, 16, 26, 27] minimal=False  <- the authors' placement
+      flip0 root1: f_j=[2, 8, 12, 14, 25, 26] minimal=True
+      flip0 root11: f_j=[4, 5, 12, 16, 22, 28] minimal=True
+      flip0 root12: f_j=[3, 4, 12, 14, 21, 27] minimal=False
+      flip0 root18: f_j=[8, 9, 12, 21, 27, 28] minimal=False
+      flip0 root24: f_j=[2, 3, 9, 12, 21, 22] minimal=False
+      flip1 root0: f_j=[0, 8, 9, 15, 21, 28] minimal=False
+      flip1 root1: f_j=[0, 7, 8, 14, 20, 26] minimal=True
+      flip1 root11: f_j=[0, 4, 10, 16, 17, 28] minimal=True
+      flip1 root12: f_j=[0, 3, 9, 15, 16, 26] minimal=False
+      flip1 root18: f_j=[0, 3, 9, 10, 20, 21] minimal=False
+      flip1 root24: f_j=[0, 3, 4, 14, 15, 21] minimal=False
+   placements giving minimal sums: 4 of 12 ; distinct rotation classes among them: 4
+
+=== Part 4: Galois
+label 6 -> {6, 12, 6, 12, 12, 6, 12, 6}
+label 12 -> {12, 6, 12, 6, 6, 12, 6, 12}
+listed weight 19 top prime 7 types with f_0 label in {6,12} and a weight 8 subsidiary containing R_2:
+   count: 0
+listed weight 19 types containing the subsidiary (R_5:R_3)+R_2 (any f_0):

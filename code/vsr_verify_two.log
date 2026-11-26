@@ -1,0 +1,45 @@
+A: exponents k mod 210 (terms e^(2 pi i k/210)) = [0, 2, 7, 16, 32, 46, 62, 76, 84, 92, 106, 122, 136, 152, 161, 166, 168]
+A: weight 17, distinct terms 17, relative order 210
+B: exponents k mod 210 (terms e^(2 pi i k/210)) = [0, 2, 4, 9, 34, 60, 64, 86, 90, 94, 120, 124, 128, 150, 154, 180, 205]
+B: weight 17, distinct terms 17, relative order 210
+Phi_210 degree 48
+C1 A: rem(sum x^k, Phi_210) = 0; numeric |value| = 6.5906e-51
+C1 B: rem(sum x^k, Phi_210) = 0; numeric |value| = 9.2164e-51
+C2 A: full sum vector mod Phi_210 zero: True; proper nonempty subsets checked 131070; vanishing ones 0
+C2 B: full sum vector mod Phi_210 zero: True; proper nonempty subsets checked 131070; vanishing ones 0
+C3 A: rotation by nu_210^-2, then nu_7 index shift 0; subsidiary sorou (exponents mod 30):
+   f_0 = [0, 2]  (weight 2)
+   f_1 = [0, 2]  (weight 2)
+   f_2 = [0, 2]  (weight 2)
+   f_3 = [0, 2]  (weight 2)
+   f_4 = [0, 2]  (weight 2)
+   f_5 = [0, 2]  (weight 2)
+   f_6 = [4, 5, 16, 27, 28]  (weight 5)
+   weight partition (2, 2, 2, 2, 2, 2, 5)
+   (valfs) all val(f_j) equal: True
+   (i) val(f_0) != 0: True
+   (ii) no f_j has a vanishing proper nonempty subsorou: True
+   (iii) common proper subsum values across all f_j: 0
+   J = [6]
+   f_0 = 1 + nu_30^2 = 1 + nu_30^28 after rotation by nu_30^-2; label k = 2, order of nu_30^k = 15
+   f_0 - f_6 = [0, 1, 2, 12, 13, 19, 20] (mod 30), weight 7, vanishes True, proper vanishing subsets 0, relative order 30
+     rotation by nu_30^-0: top prime 5 subsidiary sorou over mu_6 = [[0, 4], [5], [4, 0], [5], [5]], partition [1, 1, 1, 2, 2]
+C3 B: rotation by nu_210^-4, then nu_7 index shift 0; subsidiary sorou (exponents mod 30):
+   f_0 = [0, 8]  (weight 2)
+   f_1 = [0, 8]  (weight 2)
+   f_2 = [0, 8]  (weight 2)
+   f_3 = [0, 8]  (weight 2)
+   f_4 = [0, 8]  (weight 2)
+   f_5 = [0, 8]  (weight 2)
+   f_6 = [3, 4, 5, 16, 22]  (weight 5)
+   weight partition (2, 2, 2, 2, 2, 2, 5)
+   (valfs) all val(f_j) equal: True
+   (i) val(f_0) != 0: True
+   (ii) no f_j has a vanishing proper nonempty subsorou: True
+   (iii) common proper subsum values across all f_j: 0
+   J = [6]
+   f_0 = 1 + nu_30^8 = 1 + nu_30^22 after rotation by nu_30^-8; label k = 8, order of nu_30^k = 15
+   f_0 - f_6 = [0, 1, 7, 8, 18, 19, 20] (mod 30), weight 7, vanishes True, proper vanishing subsets 0, relative order 30
+     rotation by nu_30^-0: top prime 5 subsidiary sorou over mu_6 = [[0, 4], [5], [5], [4, 0], [5]], partition [1, 1, 1, 2, 2]
+C5: canon(A) == canon(B): False; a in (Z/210)^* with sigma_a(A) ~ B: [11, 19, 41, 71, 79, 101, 109, 131, 139, 169, 191, 199]
+C5: complex conjugate of A ~ A: True; conj of B ~ B: True

@@ -1,0 +1,28 @@
+authors' representative of (R5:2R3), exponents mod 30: [0, 1, 7, 11, 17, 18, 24]
+  pair differences k (up to +-) available for f0 = 1 + nu_30^k: [1, 4, 6, 7, 10, 11, 12, 13, 14]
+all (R5:2R3) sorou up to rotation: 2
+   [0, 1, 2, 12, 13, 19, 20] differences [1, 2, 6, 7, 8, 10, 11, 12, 13]
+   [0, 1, 7, 11, 17, 18, 24] differences [1, 4, 6, 7, 10, 11, 12, 13, 14]
+  union of differences: [1, 2, 4, 6, 7, 8, 10, 11, 12, 13, 14]
+  k= 1: genFromType sorou; accepted as type: True
+  k= 2: genFromType False; accepted as type: False
+  k= 3: genFromType False; accepted as type: False
+  k= 4: genFromType sorou; accepted as type: True
+  k= 5: genFromType False; accepted as type: False
+  k= 6: genFromType sorou; accepted as type: True
+  k= 7: genFromType sorou; accepted as type: True
+  k= 8: genFromType False; accepted as type: False
+  k= 9: genFromType False; accepted as type: False
+  k=10: genFromType sorou; accepted as type: True
+  k=11: genFromType sorou; accepted as type: True
+  k=12: genFromType sorou; accepted as type: True
+  k=13: genFromType sorou; accepted as type: True
+  k=14: genFromType sorou; accepted as type: True
+sigma_17(A) = [0, 2, 4, 7, 32, 34, 62, 64, 92, 94, 119, 122, 124, 126, 152, 168, 184]; in authors' expansion of (R7 : 1+nu_30^4 : (R5:2R3)) [1 sums]: True
+sigma_17(B) = [0, 3, 8, 30, 52, 60, 68, 90, 94, 98, 120, 128, 136, 158, 180, 185, 188]; in authors' expansion of (R7 : 1+nu_30^14 : (R5:2R3)) [1 sums]: True
+  expansion k=4: 1 sums; A in it: False; B in it: False
+  expansion k=14: 1 sums; A in it: False; B in it: False
+  expansion k=1: 6 sums; A in it: False; B in it: False
+  expansion k=2: 1 sums; A in it: True; B in it: False
+  expansion k=8: 1 sums; A in it: False; B in it: True
+  (R5:2R3) classes related by conjugation: False ; by sigma_a, a in (Z/30)^*: [7, 13, 17, 23]
