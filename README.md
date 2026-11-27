@@ -2,7 +2,7 @@
 
 Author: Michaël Perreault
 
-Version 1.0.1.
+Version 1.0.2.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24562183.svg)](https://doi.org/10.5281/zenodo.24562183)
 
@@ -16,4 +16,4 @@ Python 3 with numpy, sympy and mpmath; see [code/REPRODUCE.md](code/REPRODUCE.md
 
 ## Cite as
 
-Perreault, M. Missing types in the conjectural classification of minimal vanishing sums of roots of unity of weights 17 to 21, version 1.0.1. https://github.com/mik-tf/vanishing-sums-missing-types (DOI: [10.5281/zenodo.24562183](https://doi.org/10.5281/zenodo.24562183) (all versions; v1.0 is [10.5281/zenodo.24562184](https://doi.org/10.5281/zenodo.24562184))). See [CITATION.cff](CITATION.cff).
+Perreault, M. Missing types in the conjectural classification of minimal vanishing sums of roots of unity of weights 17 to 21, version 1.0.2. https://github.com/mik-tf/vanishing-sums-missing-types (DOI: [10.5281/zenodo.24562183](https://doi.org/10.5281/zenodo.24562183) (all versions; v1.0 is [10.5281/zenodo.24562184](https://doi.org/10.5281/zenodo.24562184))). See [CITATION.cff](CITATION.cff).

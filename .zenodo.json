@@ -4,7 +4,9 @@
   "title": "Missing types in the conjectural classification of minimal vanishing sums of roots of unity of weights 17 to 21",
   "creators": [
     {
-      "name": "Perreault, Michaël"
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
     }
   ],
   "description": "<p>Christie, Dykema and Klep list conjectural types of minimal vanishing sums of roots of unity for weights 17 to 21. We exhibit two minimal vanishing sums of weight 17 not in the list, prove by hand that they vanish and are minimal, and prove by a Galois argument that the weight 17 list cannot be complete. An exact search independent of floating point reproduces weights 2 to 16 and finds 8260, 22349, 56819, 147137 and 401896 rotation classes at weights 17 to 21 against 8258, 22325, 56639, 145587 and 388920 from the list, with no listed sum missing. We trace the omissions to code paths of the released generator, some of which a Galois closure check cannot detect.</p>",
@@ -15,7 +17,7 @@
     "exact computation"
   ],
   "license": "cc-by-4.0",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "related_identifiers": [
     {
       "identifier": "https://github.com/mik-tf/vanishing-sums-missing-types",
