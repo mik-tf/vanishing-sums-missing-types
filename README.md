@@ -2,13 +2,17 @@
 
 Author: Michaël Perreault
 
-Version 1.0.2.
+Version 1.0.3.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24562183.svg)](https://doi.org/10.5281/zenodo.24562183)
 
-Christie, Dykema and Klep list conjectural types of minimal vanishing sums of roots of unity for weights 17 to 21. This note exhibits two minimal vanishing sums of weight 17 that are not in that list, proves by hand that they vanish and are minimal (Theorem 4), proves without any search that the weight 17 list is not closed under Galois conjugation and so is incomplete (Theorem 6), and reports an exact search (8260, 22349, 56819, 147137 and 401896 classes at weights 17 to 21 against 8258, 22325, 56639, 145587 and 388920, computed). The omissions are traced to code paths of the released generator (Section 7).
+Christie, Dykema and Klep list conjectural types of minimal vanishing sums of roots of unity for weights 17 to 21. This note exhibits two minimal vanishing sums of weight 17 that are not in that list, proves by hand that they vanish and are minimal (Theorem 4), proves without any search that the weight 17 list is not closed under Galois conjugation and so is incomplete (Theorem 6), and reports an exact search (8260, 22349, 56819, 147137 and 401896 classes at weights 17 to 21 against 8258, 22325, 56639, 145587 and 388920, computed; the same totals were reported earlier as provisional by Ward, Daugherty and Ryan, Zenodo 10.5281/zenodo.23483793). The omissions are traced to code paths of the released generator (Section 7).
 
 Source: [paper.md](paper.md). Text: CC BY 4.0 ([LICENSE-paper.md](LICENSE-paper.md)). Code in `code/`: MIT ([LICENSE](LICENSE)).
+
+## Changes
+
+Version 1.0.3 (2026-11-27): Lemma 2 now states that every subsidiary sum is nonempty (or CDK's top-prime hypothesis) for the "only if" half of minimality; the earlier record of Ward, Daugherty and Ryan, which reports the same five totals as provisional, is cited; no result, search or count changes. Version 1.0.2: an apostrophe fix. Version 1.0.1: the DOI.
 
 ## Re-run
 
@@ -16,4 +20,4 @@ Python 3 with numpy, sympy and mpmath; see [code/REPRODUCE.md](code/REPRODUCE.md
 
 ## Cite as
 
-Perreault, M. Missing types in the conjectural classification of minimal vanishing sums of roots of unity of weights 17 to 21, version 1.0.2. https://github.com/mik-tf/vanishing-sums-missing-types (DOI: [10.5281/zenodo.24562183](https://doi.org/10.5281/zenodo.24562183) (all versions; v1.0 is [10.5281/zenodo.24562184](https://doi.org/10.5281/zenodo.24562184))). See [CITATION.cff](CITATION.cff).
+Perreault, M. Missing types in the conjectural classification of minimal vanishing sums of roots of unity of weights 17 to 21, version 1.0.3. https://github.com/mik-tf/vanishing-sums-missing-types (DOI: [10.5281/zenodo.24562183](https://doi.org/10.5281/zenodo.24562183) (all versions; v1.0 is [10.5281/zenodo.24562184](https://doi.org/10.5281/zenodo.24562184))). See [CITATION.cff](CITATION.cff).
