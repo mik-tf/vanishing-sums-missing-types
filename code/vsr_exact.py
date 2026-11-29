@@ -32,6 +32,8 @@ import numpy as np
 
 WMAX = int(sys.argv[1]) if len(sys.argv) > 1 else 13
 OUT = sys.argv[2] if len(sys.argv) > 2 else None
+# third argument 'notimings': leave the run times out of the output file, so two runs write the same bytes
+NOTIMINGS = len(sys.argv) > 3 and sys.argv[3] == 'notimings'
 
 
 def primes_upto(n):
@@ -321,8 +323,10 @@ def main():
               (w, len(L[w]), bad, stats['cand'], stats['tuples'], t1 - t0, t2 - t1), flush=True)
     print("total_s=%.2f N=%d" % (time.time() - t_all, N), flush=True)
     if OUT:
-        json.dump({'N': N, 'classes': {str(w): [list(S) for S in L[w]] for w in L},
-                   'timings': {str(w): v for w, v in timings.items()}}, open(OUT, 'w'))
+        data = {'N': N, 'classes': {str(w): [list(S) for S in L[w]] for w in L}}
+        if not NOTIMINGS:
+            data['timings'] = {str(w): v for w, v in timings.items()}
+        json.dump(data, open(OUT, 'w'))
 
 
 if __name__ == '__main__':

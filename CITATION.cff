@@ -7,9 +7,10 @@ authors:
     given-names: Michaël
     orcid: "https://orcid.org/0009-0003-0017-7658"
     affiliation: "Independent researcher"
-version: "1.0.3"
+abstract: "Christie, Dykema and Klep list conjectural types of minimal vanishing sums of roots of unity for weights 17 to 21. We exhibit two minimal vanishing sums of weight 17 not in the list and prove that the weight 17 list cannot be complete. An exact search finds more rotation classes than the list at weights 17 to 21, with no listed sum missing. We also correct one hypothesis in Lemma 2 of versions 1.0 to 1.0.2, which does not affect the results (see the Correction)."
+version: "1.0.4"
 doi: "10.5281/zenodo.24562183"
-date-released: "2026-11-27"
+date-released: "2026-11-29"
 repository-code: "https://github.com/mik-tf/vanishing-sums-missing-types"
 license: CC-BY-4.0
 keywords:
