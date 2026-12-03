@@ -33,7 +33,7 @@ rep = to30(support.genFromType(T52))
 print("authors' representative of (R5:2R3), exponents mod 30:", rep)
 print("  pair differences k (up to +-) available for f0 = 1 + nu_30^k:", diffs(rep, 30))
 
-# 2. All sorou of type (R5:2R3) up to rotation, built from Definition 2.5 directly:
+# 2. All sorou of type (R5:2R3) up to rotation, built from Definition 2.4 directly:
 #    sum_j nu_5^j g_j, g_0 = 1, two of g_1..g_4 equal to nu_6 + nu_6^5 (so 1 - g_j = R_3 rotated), rest = 1.
 #    term nu_5^j nu_6^b = nu_30^(6j + 5b).
 allreps = set()

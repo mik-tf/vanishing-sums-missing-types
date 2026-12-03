@@ -29,4 +29,4 @@ CONTROL f0= [[1, 0], [30, 11], [30, 1]] combos 28 accepted 6 of which in authors
 CONTROL f0= [[1, 0], [30, 12], [30, 6]] combos 28 accepted 6 of which in authors types.txt: 6
 CONTROL f0= [[1, 0], [30, 13], [30, 10]] combos 28 accepted 0 of which in authors types.txt: 0
 CONTROL f0= [[1, 0], [30, 14], [30, 13]] combos 28 accepted 0 of which in authors types.txt: 0
-CONTROL ALL 91: accepted 66 of which in types.txt 66  (types.txt w21 p7 |f0|=3 total 66)
+CONTROL ALL 91: accepted 66 of which in types.txt 66  (types.txt, weight 21, top prime 7, |f0|=3, total 66)

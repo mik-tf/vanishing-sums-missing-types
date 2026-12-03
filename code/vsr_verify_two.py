@@ -100,7 +100,7 @@ def main():
             R = [(k - s) % 210 for k in S]
             f = fs_of(R)
             w = sorted(len(t) for t in f)
-            # Definition 2.5(b): 1 in f_0, w(f_0) minimal; reindex so f_0 is index 0 (rotation by nu_7^-a)
+            # Definition 2.4(b): 1 in f_0, w(f_0) minimal; reindex so f_0 is index 0 (rotation by nu_7^-a)
             for a in range(7):
                 if 0 in f[a] and len(f[a]) == w[0]:
                     g = f[a:] + f[:a]

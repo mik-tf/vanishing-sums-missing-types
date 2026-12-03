@@ -51,4 +51,4 @@ for f0 in G:
     out, nc = run_f0(f0)
     acc += len(out)
     tot += sum(1 for o in out if o in listed)
-print('CONTROL ALL 91: accepted', acc, 'of which in types.txt', tot, ' (types.txt w21 p7 |f0|=3 total %d)' % len(listed))
+print('CONTROL ALL 91: accepted', acc, 'of which in types.txt', tot, ' (types.txt, weight 21, top prime 7, |f0|=3, total %d)' % len(listed))

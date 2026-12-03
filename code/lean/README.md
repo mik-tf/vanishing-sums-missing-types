@@ -1,4 +1,4 @@
-# Lean certificate for paper 7 (weight 17 sums A and B)
+# Lean certificate of the missing-types paper (weight 17 sums A and B)
 
 Lean 4.36.0 (`lean-toolchain`), Mathlib tag `v4.36.0` (rev `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`, pinned in `lake-manifest.json`).
 
@@ -21,7 +21,7 @@ For every `z : ℂ` with `IsPrimitiveRoot z 210`, and for `ks = ksA` and `ks = k
 
 ```
 cd code/lean
-python3 gen_tables.py        # optional: regenerates P7/Data.lean and cross-checks in Python (about 1 minute)
+python3 gen_tables.py        # optional: regenerates MissingTypes/Data.lean and cross-checks in Python (about 1 minute)
 lake update                  # fetches Mathlib and its prebuilt cache (never compiles Mathlib)
 LEAN_NUM_THREADS=3 nice -n 19 lake build
 ```
@@ -30,6 +30,6 @@ LEAN_NUM_THREADS=3 nice -n 19 lake build
 
 ## Files
 
-- `P7/Data.lean`: generated: `cyc210`, `ksA`, `ksB`, `tabA`, `tabB`.
-- `P7/Main.lean`: all definitions and proofs.
+- `MissingTypes/Data.lean`: generated: `cyc210`, `ksA`, `ksB`, `tabA`, `tabB`.
+- `MissingTypes/Main.lean`: all definitions and proofs.
 - `gen_tables.py`: table generator and independent Python check.

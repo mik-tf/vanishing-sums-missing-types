@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Figures of paper 7. Data are read from code/vsr_verify_two.py (sums A, B as
+"""Figures of the missing-types paper. Data are read from code/vsr_verify_two.py (sums A, B as
 exponents mod 510510), from paper.md (results table) and from the orbit
 definition k -> a k mod 30. Output: vector PDFs in ../../figures/.
 Run: python3 -I make_figures.py   (needs numpy, matplotlib)"""

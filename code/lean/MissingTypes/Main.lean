@@ -1,8 +1,8 @@
 import Mathlib
-import P7.Data
+import MissingTypes.Data
 
 /-!
-# Paper 7: Lean certificate for the two weight 17 sums A and B
+# The missing-types paper: Lean certificate for the two weight 17 sums A and B
 
 Let `z` be any primitive 210th root of unity in `ℂ`.  With `ksA`, `ksB` the exponent lists of the
 paper (17 distinct exponents each), this file proves, for `ks = ksA` and `ks = ksB`:
@@ -26,7 +26,7 @@ Only the finite computations `decide +kernel` are left: they are checked by the 
 
 open Polynomial
 
-namespace P7
+namespace MissingTypes
 
 /-! ## Integer vectors and their evaluation -/
 
@@ -289,9 +289,9 @@ theorem B_minimal (z : ℂ) (hz : IsPrimitiveRoot z 210) (l : List Nat) (hl : l.
 theorem exists_root : ∃ z : ℂ, IsPrimitiveRoot z 210 :=
   ⟨Complex.exp (2 * Real.pi * Complex.I / (210 : ℕ)), Complex.isPrimitiveRoot_exp 210 (by norm_num)⟩
 
-end P7
+end MissingTypes
 
-#print axioms P7.A_vanishes
-#print axioms P7.A_minimal
-#print axioms P7.B_vanishes
-#print axioms P7.B_minimal
+#print axioms MissingTypes.A_vanishes
+#print axioms MissingTypes.A_minimal
+#print axioms MissingTypes.B_vanishes
+#print axioms MissingTypes.B_minimal
