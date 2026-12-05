@@ -9,7 +9,7 @@
       "affiliation": "Independent researcher"
     }
   ],
-  "description": "<p>Christie, Dykema and Klep list conjectural types of minimal vanishing sums of roots of unity for weights 17 to 21. We exhibit two minimal vanishing sums of weight 17 not in the list, prove by hand that they vanish and are minimal, and prove by a Galois argument that the weight 17 list cannot be complete. An exact search independent of floating point reproduces weights 2 to 16 and finds 8260, 22349, 56819, 147137 and 401896 rotation classes at weights 17 to 21 against 8258, 22325, 56639, 145587 and 388920 from the list, with no listed sum missing; the same totals were reported earlier as provisional by Ward, Daugherty and Ryan (Zenodo 10.5281/zenodo.23483793). We trace the omissions to code paths of the released generator, some of which a Galois closure check cannot detect. Version 1.0.5 corrects two statements of version 1.0.4; see the Version history.</p>",
+  "description": "<p>Christie, Dykema and Klep list conjectural types of minimal vanishing sums of roots of unity for weights 17 to 21. We exhibit two minimal vanishing sums of weight 17 whose types are not in the list, prove by hand that they vanish and are minimal, and prove by a Galois argument that the weight 17 list cannot be complete. An exact search independent of floating point reproduces weights 2 to 16 and finds 8260, 22349, 56819, 147137 and 401896 rotation classes at weights 17 to 21 against 8258, 22325, 56639, 145587 and 388920 from the expansion of the listed types, with no sum from the listed types missing; the same totals were reported earlier as provisional by Ward, Daugherty and Ryan (Zenodo 10.5281/zenodo.23483793). We trace the omissions to code paths of the released generator, some of which a Galois closure check cannot detect. Version 1.0.6 corrects seven statements of version 1.0.5 and adds to the abstract the credit to Ward, Daugherty and Ryan for 336 sums of height 2 at weight 21; see the Version history.</p>",
   "keywords": [
     "vanishing sums of roots of unity",
     "cyclotomic relations",
@@ -17,7 +17,7 @@
     "exact computation"
   ],
   "license": "cc-by-4.0",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "related_identifiers": [
     {
       "identifier": "https://github.com/mik-tf/vanishing-sums-missing-types",
