@@ -178,8 +178,10 @@ def fig_counts():
     ax.plot([w - 0.07 for w in ws], [rows[w]["ls"] for w in ws], "s", mfc="white", mec="k", ms=6, mew=1.2, label="listed sums")
     for w in ws:
         r = rows[w]
-        ax.annotate(rf"$+{r['extra']}$ sums, {r['new']} new types", (w, r["ours"]),
-                    (0, 10), textcoords="offset points", ha="center", fontsize=8)
+        # end labels are anchored inward so none touches the axis or runs off the plot
+        ha, dx = {17: ("left", -6), 21: ("right", 6)}.get(w, ("center", 0))
+        ax.annotate(f"+{r['extra']} sums, {r['new']} new types", (w, r["ours"]),
+                    (dx, 10), textcoords="offset points", ha=ha, fontsize=8)
     ax.set_xticks(ws); ax.set_xlabel("weight"); ax.set_ylabel("rotation classes")
     ax.set_xlim(16.4, 21.6); ax.set_ylim(5e3, 2e6)
     ax.legend(frameon=False, loc="upper left", fontsize=8)

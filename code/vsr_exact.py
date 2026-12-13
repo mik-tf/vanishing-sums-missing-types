@@ -319,9 +319,12 @@ def main():
         bad = sum(1 for S in L[w] if not brute_minimal_vanishing(S))
         t2 = time.time()
         timings[w] = (t1 - t0, t2 - t1)
-        print("w=%d classes=%d verified_exact_bad=%d cand=%d tuples=%d search_s=%.2f verify_s=%.2f" %
-              (w, len(L[w]), bad, stats['cand'], stats['tuples'], t1 - t0, t2 - t1), flush=True)
-    print("total_s=%.2f N=%d" % (time.time() - t_all, N), flush=True)
+        # counts on stdout (the same on every run), run times on stderr
+        print("w=%d classes=%d verified_exact_bad=%d cand=%d tuples=%d" %
+              (w, len(L[w]), bad, stats['cand'], stats['tuples']), flush=True)
+        print("w=%d search_s=%.2f verify_s=%.2f" % (w, t1 - t0, t2 - t1), file=sys.stderr, flush=True)
+    print("N=%d" % N, flush=True)
+    print("total_s=%.2f" % (time.time() - t_all), file=sys.stderr, flush=True)
     if OUT:
         data = {'N': N, 'classes': {str(w): [list(S) for S in L[w]] for w in L}}
         if not NOTIMINGS:

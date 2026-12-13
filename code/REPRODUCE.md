@@ -2,7 +2,7 @@
 
 Python 3 with numpy, sympy, mpmath. Run from this directory, one core. The authors' code is the object under test: clone https://github.com/lchristie/Sums-of-Roots-of-Unity at commit `b0563b270dc89ed7ca9e195535a107d5a81cc6dc` and set `CDK_SRC` to the clone (`export CDK_SRC=/path/to/Sums-of-Roots-of-Unity`). Steps 1 and 3 do not need it. Times measured on a loaded desktop (variable, about 7 to 60 s each).
 
-1. Exact search, weights 2 to 17 (about 10 to 13 s):
+1. Exact search, weights 2 to 17 (about 10 to 25 s; counts go to stdout, run times to stderr):
    `python3 -I vsr_exact.py 17 w17.json`  (log: vsr_exact_w17.log; expect `w=17 classes=8260 verified_exact_bad=0`)
 2. Comparison with the authors' list (about 60 s). Needs a clone of github.com/lchristie/Sums-of-Roots-of-Unity at `$CDK_SRC` (files support.py, SorouGenerator.py, types.txt):
    `python3 -I vsr_compare.py w17.json "$CDK_SRC" 2 17 cmp.json 17`  (log: vsr_compare_w17.log; expect 0 differences at weights 2 to 16, `only_ours=2` at 17)
@@ -27,5 +27,5 @@ Python 3 with numpy, sympy, mpmath. Run from this directory, one core. The autho
    a. Fast check (under a second). Get the OEIS b-file from https://oeis.org/A006561/b006561.txt (20000 lines, `n a(n)`), then
       `cd code/poonen_rubinstein`
       `python3 -I compare_in.py b006561.txt counts_3_210.txt` (expect: 208 values for n = 3..210, none missing, 0 exact splits, `ours != PR formula: []`, `ours != OEIS: []`, `PR formula != OEIS (same n): []`, and 0 mismatches of the formula against the b-file for n = 3..20000; the formula is Theorem 1 of arXiv math/9508209 v3, with the corrected coefficient 262 in the delta_6 term). The output equals `compare_in.log`.
-      `python3 -I types_w12.py vsr12.json` (expect the per-weight and per-type table of the 107 sums of weight at most 12, ending `ALL TYPES MATCH`; equal to `types_w12.log`). `vsr12.json` is the output of `python3 vsr_exact.py 12` (step 2 scripts, 0.03 s).
+      `python3 -I types_w12.py vsr12.json` (expect the per-type table of the 107 sums of weight at most 12, ending `ALL TYPES MATCH`; equal to `types_w12.log`). `vsr12.json` is the output of `python3 vsr_exact.py 12` (step 2 scripts, 0.03 s).
    b. Full rerun of the counts. `gcc -O2 -o ipoints ipoints.c -lm`, then `./ipoints 3 210 > counts.txt` and compare it with the shipped file. The arguments are NLO NHI (inclusive, n at most 255). Runtimes: n = 3 to 150 took about 38 s on a desktop; n = 151 to 210 took several hours on a multi-core server (we split the range over four processes and concatenated the outputs). A smoke run `./ipoints 3 40` takes about 0.1 s and equals the first 38 lines of the shipped file. Every identification of two crossing points is proved by an exact integer test in Z[x]/Phi_n; floating point is only a separation filter. The check covers 3 <= n <= 210 only; larger n are not checked here.

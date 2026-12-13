@@ -1,0 +1,5 @@
+name = "VanishingSums"
+defaultTargets = ["VanishingSums"]
+
+[[lean_lib]]
+name = "VanishingSums"

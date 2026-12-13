@@ -1,0 +1,68 @@
+COMPARATOR_HOST a build host
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+COMPARATOR_START 2026-12-12T21:23:31Z
+Resolving dependencies
+Building Challenge
+✔ [2/18] Built Challenge.VanishingSums.Poly (662ms)
+✔ [4/18] Built Challenge.VanishingSums.Data (3.5s)
+⚠ [6/18] Built Challenge.VanishingSums.Cyclo (415ms)
+warning: Challenge/VanishingSums/Cyclo.lean:23:8: declaration uses `sorry`
+✔ [8/18] Built Challenge.VanishingSums.Galois (641ms)
+✔ [10/18] Built Challenge.VanishingSums.Sums (574ms)
+⚠ [12/18] Built Challenge.VanishingSums.Main (2.2s)
+warning: Challenge/VanishingSums/Main.lean:18:8: declaration uses `sorry`
+warning: Challenge/VanishingSums/Main.lean:21:8: declaration uses `sorry`
+warning: Challenge/VanishingSums/Main.lean:24:8: declaration uses `sorry`
+warning: Challenge/VanishingSums/Main.lean:27:8: declaration uses `sorry`
+warning: Challenge/VanishingSums/Main.lean:39:8: declaration uses `sorry`
+warning: Challenge/VanishingSums/Main.lean:46:8: declaration uses `sorry`
+warning: Challenge/VanishingSums/Main.lean:51:8: declaration uses `sorry`
+warning: Challenge/VanishingSums/Main.lean:59:8: declaration uses `sorry`
+✔ [14/18] Built Challenge.VanishingSums (379ms)
+✔ [16/18] Built Challenge (383ms)
+Build completed successfully (18 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, VanishingSums.A_vanishes, VanishingSums.B_vanishes, VanishingSums.A_minimal, VanishingSums.B_minimal, VanishingSums.phi210_moebius, VanishingSums.B_is_sigma11_A, VanishingSums.twelve_units, VanishingSums.label_rot_invariant, VanishingSums.table_not_galois_closed, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+ℹ [12/18] Replayed VanishingSums.Main
+info: VanishingSums/Main.lean:59:0: 'VanishingSums.A_vanishes' does not depend on any axioms
+info: VanishingSums/Main.lean:60:0: 'VanishingSums.B_vanishes' does not depend on any axioms
+info: VanishingSums/Main.lean:61:0: 'VanishingSums.A_minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: VanishingSums/Main.lean:62:0: 'VanishingSums.B_minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: VanishingSums/Main.lean:63:0: 'VanishingSums.phi210_moebius' does not depend on any axioms
+info: VanishingSums/Main.lean:64:0: 'VanishingSums.B_is_sigma11_A' does not depend on any axioms
+info: VanishingSums/Main.lean:65:0: 'VanishingSums.twelve_units' does not depend on any axioms
+info: VanishingSums/Main.lean:66:0: 'VanishingSums.label_rot_invariant' depends on axioms: [propext]
+info: VanishingSums/Main.lean:67:0: 'VanishingSums.table_not_galois_closed' does not depend on any axioms
+✔ [16/18] Built Solution (375ms)
+Build completed successfully (18 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, VanishingSums.A_vanishes, VanishingSums.B_vanishes, VanishingSums.A_minimal, VanishingSums.B_minimal, VanishingSums.phi210_moebius, VanishingSums.B_is_sigma11_A, VanishingSums.twelve_units, VanishingSums.label_rot_invariant, VanishingSums.table_not_galois_closed, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+	Command being timed: "timeout 3600 nice -n 19 lake comparator --config comparator.json"
+	User time (seconds): 0.91
+	System time (seconds): 0.14
+	Percent of CPU this job got: 0%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 8:55.77
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 128124
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 10236
+	Voluntary context switches: 2974
+	Involuntary context switches: 13
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+COMPARATOR_RC=0
+COMPARATOR_END 2026-12-12T21:32:26Z

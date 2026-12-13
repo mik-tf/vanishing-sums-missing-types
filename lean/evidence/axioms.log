@@ -1,0 +1,36 @@
+AXIOMS_COMMAND lake env lean VanishingSums/Main.lean
+AXIOMS_START 2026-12-12T21:07:43Z
+'VanishingSums.A_vanishes' does not depend on any axioms
+'VanishingSums.B_vanishes' does not depend on any axioms
+'VanishingSums.A_minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VanishingSums.B_minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VanishingSums.phi210_moebius' does not depend on any axioms
+'VanishingSums.B_is_sigma11_A' does not depend on any axioms
+'VanishingSums.twelve_units' does not depend on any axioms
+'VanishingSums.label_rot_invariant' depends on axioms: [propext]
+'VanishingSums.table_not_galois_closed' does not depend on any axioms
+	Command being timed: "nice -n 19 lake env lean VanishingSums/Main.lean"
+	User time (seconds): 299.81
+	System time (seconds): 31.20
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:36.88
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 7934124
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 6844492
+	Voluntary context switches: 9723
+	Involuntary context switches: 4349
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+AXIOMS_RC=0
+AXIOMS_END 2026-12-12T21:13:20Z

@@ -1,0 +1,26 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "VanishingSums.A_vanishes",
+    "VanishingSums.B_vanishes",
+    "VanishingSums.A_minimal",
+    "VanishingSums.B_minimal",
+    "VanishingSums.phi210_moebius",
+    "VanishingSums.B_is_sigma11_A",
+    "VanishingSums.twelve_units",
+    "VanishingSums.label_rot_invariant",
+    "VanishingSums.table_not_galois_closed"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "nanoda_bin"
+    ]
+  }
+}

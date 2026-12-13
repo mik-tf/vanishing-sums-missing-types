@@ -1,0 +1,42 @@
+BUILD_HOST a build host
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+BUILD_COMMAND lake build VanishingSums VanishingSums.Main
+BUILD_START 2026-12-12T21:07:43Z
+info: VanishingSums: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+ℹ [12/16] Replayed VanishingSums.Main
+info: VanishingSums/Main.lean:59:0: 'VanishingSums.A_vanishes' does not depend on any axioms
+info: VanishingSums/Main.lean:60:0: 'VanishingSums.B_vanishes' does not depend on any axioms
+info: VanishingSums/Main.lean:61:0: 'VanishingSums.A_minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: VanishingSums/Main.lean:62:0: 'VanishingSums.B_minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: VanishingSums/Main.lean:63:0: 'VanishingSums.phi210_moebius' does not depend on any axioms
+info: VanishingSums/Main.lean:64:0: 'VanishingSums.B_is_sigma11_A' does not depend on any axioms
+info: VanishingSums/Main.lean:65:0: 'VanishingSums.twelve_units' does not depend on any axioms
+info: VanishingSums/Main.lean:66:0: 'VanishingSums.label_rot_invariant' depends on axioms: [propext]
+info: VanishingSums/Main.lean:67:0: 'VanishingSums.table_not_galois_closed' does not depend on any axioms
+Build completed successfully (16 jobs).
+	Command being timed: "nice -n 19 lake build VanishingSums VanishingSums.Main"
+	User time (seconds): 0.06
+	System time (seconds): 0.02
+	Percent of CPU this job got: 50%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.18
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 110152
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 3394
+	Voluntary context switches: 50
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+BUILD_RC=0
+BUILD_END 2026-12-12T21:07:43Z

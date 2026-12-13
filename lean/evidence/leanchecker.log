@@ -1,0 +1,24 @@
+LEANCHECKER_START 2026-12-12T21:13:20Z
+LEANCHECKER_COMMAND lake env leanchecker VanishingSums
+  wall 298.92 s, max rss 8223660 kB
+LEANCHECKER_MODULE VanishingSums RC=0
+LEANCHECKER_COMMAND lake env leanchecker VanishingSums.Cyclo
+  wall 12.49 s, max rss 1546020 kB
+LEANCHECKER_MODULE VanishingSums.Cyclo RC=0
+LEANCHECKER_COMMAND lake env leanchecker VanishingSums.Data
+  wall 0.94 s, max rss 449096 kB
+LEANCHECKER_MODULE VanishingSums.Data RC=0
+LEANCHECKER_COMMAND lake env leanchecker VanishingSums.Galois
+  wall 1.18 s, max rss 462372 kB
+LEANCHECKER_MODULE VanishingSums.Galois RC=0
+LEANCHECKER_COMMAND lake env leanchecker VanishingSums.Main
+  wall 294.63 s, max rss 7801268 kB
+LEANCHECKER_MODULE VanishingSums.Main RC=0
+LEANCHECKER_COMMAND lake env leanchecker VanishingSums.Poly
+  wall 0.99 s, max rss 449324 kB
+LEANCHECKER_MODULE VanishingSums.Poly RC=0
+LEANCHECKER_COMMAND lake env leanchecker VanishingSums.Sums
+  wall 0.93 s, max rss 450084 kB
+LEANCHECKER_MODULE VanishingSums.Sums RC=0
+LEANCHECKER_RC=0
+LEANCHECKER_END 2026-12-12T21:23:30Z
