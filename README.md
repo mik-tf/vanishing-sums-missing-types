@@ -1,8 +1,8 @@
 # Missing types in the conjectural classification of minimal vanishing sums of roots of unity of weights 17 to 21
 
-Author: Michaël Perreault
+Author: Michaël Perreault (Independent researcher, ORCID https://orcid.org/0009-0003-0017-7658)
 
-Version 1.1.0, 2026-12-13.
+Version 1.2, 2026-12-20.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24562183.svg)](https://doi.org/10.5281/zenodo.24562183)
 
@@ -11,6 +11,8 @@ Christie, Dykema and Klep list conjectural types of minimal vanishing sums of ro
 Source: [paper.md](paper.md). Text: CC BY 4.0 ([LICENSE-paper.md](LICENSE-paper.md)). Code in `code/`: MIT ([LICENSE](LICENSE)).
 
 ## Changes
+
+Version 1.2 (2026-12-20): clarifies diagnostic-correction scope and Lean trust boundary in Abstract and Concluding remarks, adds canonical Page-1 ORCID and compact Version 1.2 / DOI front matter, adds Pandoc table captions and bridging prose, removes backticks on upstream [CDK] filenames, and rebuilds the PDF. No theorem, count or table entry changes.
 
 Version 1.1.0: corrects one statement of version 1.0.6. Version 1.0.6 listed among the paper's contributions that no weight 21 sum has height 3 or more, which Fathi (https://doi.org/10.5281/zenodo.25110736) proves for all minimal vanishing sums; our count is now presented as an independent confirmation and Fathi is cited. Also adds a second Lean 4 development in [lean/](lean/README.md), with no dependency beyond Lean core, that checks the vanishing and minimality of the sums A and B (Theorem 4) and the finite computations behind Lemma 5 and Theorem 6. No theorem, constant or threshold changes.
 
@@ -26,4 +28,4 @@ Two Lean 4 developments check the results on A and B. `code/lean/` uses Mathlib 
 
 ## Cite as
 
-Perreault, M. Missing types in the conjectural classification of minimal vanishing sums of roots of unity of weights 17 to 21, version 1.1.0. https://github.com/mik-tf/vanishing-sums-missing-types (DOI: [10.5281/zenodo.24562183](https://doi.org/10.5281/zenodo.24562183) (all versions; v1.0 is [10.5281/zenodo.24562184](https://doi.org/10.5281/zenodo.24562184))). See [CITATION.cff](CITATION.cff).
+Perreault, M. Missing types in the conjectural classification of minimal vanishing sums of roots of unity of weights 17 to 21, version 1.2. https://github.com/mik-tf/vanishing-sums-missing-types (DOI: [10.5281/zenodo.24562183](https://doi.org/10.5281/zenodo.24562183) (all versions; v1.0 is [10.5281/zenodo.24562184](https://doi.org/10.5281/zenodo.24562184))). See [CITATION.cff](CITATION.cff).
